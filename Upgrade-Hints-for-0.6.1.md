@@ -2,6 +2,8 @@
 
 Version 0.6.1 of this plugin will introduce an additional optional configuration parameter: **filter_tags**. 
 
+This takes advantage of a recent change in Liveblog: Editors can tag their posts. We use this to make clear if a post has a national audience or is aimed at a regional readership. 
+
 If the parameter is set, livebridge will forward only selected posts from a Liveblog source.
 
 Please see the example configuration below for an example of how to set this up. 
